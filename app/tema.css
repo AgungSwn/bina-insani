@@ -1,0 +1,13 @@
+/* Pilihan warna aplikasi, semua diambil dari gedung dan logo Bina Insani */
+html[data-tema="ungu"]{--cokelat:#6E4A8E;--cokelat-tua:#4B2F66;--cokelat-muda:#9C7DB8;--krem:#F5F0F8;--krem-2:#E9DFF0;--pasir:#DCCDE6;--emas:#B98A4A;--emas-muda:#E6C894;--garis:#E4D9EC;--teks:#34283F;--teks-2:#776A82;--oranye:#EE8A2E}
+html[data-tema="oranye"]{--cokelat:#C2671C;--cokelat-tua:#7A3E0E;--cokelat-muda:#E0A06A;--krem:#FFF6EC;--krem-2:#FBE6CF;--pasir:#F2D3B0;--emas:#A8895F;--emas-muda:#E9CFA6;--garis:#F1DEC6;--teks:#3E2A1C;--teks-2:#806A5A;--oranye:#1F8FC2}
+html[data-tema="biru"]{--cokelat:#1F6F95;--cokelat-tua:#134B66;--cokelat-muda:#5E9DBB;--krem:#EEF6FA;--krem-2:#DCEBF3;--pasir:#C7DDE9;--emas:#C99A4A;--emas-muda:#EAD3A4;--garis:#D6E6EF;--teks:#1F3440;--teks-2:#5F7480;--oranye:#EE8A2E}
+.hero{background:linear-gradient(110deg,color-mix(in srgb,var(--cokelat-tua) 95%,transparent) 0%,color-mix(in srgb,var(--cokelat) 85%,transparent) 55%,color-mix(in srgb,var(--cokelat) 35%,transparent)),url(/gedung.svg) center/cover}
+.login .foto{background:linear-gradient(0deg,color-mix(in srgb,var(--cokelat-tua) 85%,transparent),color-mix(in srgb,var(--cokelat-tua) 10%,transparent) 60%),url(/gedung.svg) center/cover}
+.tema{display:flex;gap:6px;align-items:center;background:#fff;border:2px solid var(--oranye);border-radius:999px;padding:4px 8px 4px 10px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.tema button{width:24px;height:24px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.15);cursor:pointer;padding:0}
+.tema button.on{box-shadow:0 0 0 2px var(--oranye)}
+.tema .lbl{font-size:.8rem;font-weight:700;color:var(--cokelat-tua);margin-right:2px;white-space:nowrap}
+.tema-login{margin-top:6px}
+.tema-login .tema{display:inline-flex}
+@media (max-width: 900px){.tema{padding:3px 6px 3px 8px;gap:5px}.tema .lbl .t{display:none}.tema button{width:22px;height:22px}}

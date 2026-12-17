@@ -1,0 +1,4 @@
+@media (max-width: 900px){
+  .switch{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .switch a{white-space:nowrap}
+}

@@ -1,0 +1,18 @@
+/* Font Poppins + tampilan stabil (tidak goyang) */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (min-width: 901px){html{scrollbar-gutter:stable}}
+.kpi>*{position:relative;z-index:1}
+body,button,input,select,textarea{font-family:var(--font-poppins),system-ui,-apple-system,"Segoe UI",sans-serif}
+body{overflow-x:clip}
+.grid>*,.main,.card{min-width:0}
+img{max-width:100%}
+.switch{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.switch::-webkit-scrollbar{display:none}
+.switch a{white-space:nowrap;flex:none}
+.isu{min-width:0}.isu>div{min-width:0;overflow-wrap:anywhere}
+.ring{flex:none}
+@media (max-width: 900px){
+  input,select,textarea{font-size:16px}
+  .topbar{min-height:56px}
+  .tabbar a{-webkit-tap-highlight-color:transparent}
+}
