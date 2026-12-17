@@ -6,10 +6,16 @@ import { Poppins } from "next/font/google";
 const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], display: "swap", variable: "--font-poppins" });
 
 export const metadata = {
+  metadataBase: new URL("https://binainsani.aystalampa.my.id"),
   title: "SD Bina Insani · Buku Induk Digital",
   description: "Aplikasi data sekolah dan persiapan Dapodik SD Bina Insani Malang",
   manifest: "/manifest.webmanifest",
-  icons: { icon: "/logo.png", apple: "/logo.png" },
+  openGraph: {
+    type: "website",
+    siteName: "SD Bina Insani",
+    locale: "id_ID",
+  },
+  twitter: { card: "summary_large_image" },
 };
 export const viewport = { themeColor: "#7B5E57", width: "device-width", initialScale: 1 };
 

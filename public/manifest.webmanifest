@@ -1,2 +1,2 @@
 { "name": "SD Bina Insani", "short_name": "Bina Insani", "start_url": "/dashboard", "display": "standalone",
-  "background_color": "#F4ECDF", "theme_color": "#7B5E57", "icons": [{ "src": "/logo.png", "sizes": "88x99", "type": "image/png" }] }
+  "background_color": "#F4ECDF", "theme_color": "#7B5E57", "icons": [{ "src": "/icon.png", "sizes": "512x512", "type": "image/png" }, { "src": "/apple-icon.png", "sizes": "180x180", "type": "image/png" }] }
